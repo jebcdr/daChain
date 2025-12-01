@@ -1,0 +1,9 @@
+# .gitignore
+__pycache__/
+*.py[cod]
+.vscode/
+venv/
+.env
+node_config.json
+genesis_block.json
+all_user_keys.json
